@@ -28,6 +28,7 @@ export const resources = {
   tp: {
     translation: { 
       greeting: ["󱥬󱤀󱦜󱤴󱤑", ""],
+      longerGreeting: ["󱥬󱤀󱦜󱤴󱤑", ""],
       name: timePassed => ("󱦐" + wordFromSecond(["󱥤󱦜󱥴󱦜", "󱥚󱥯󱥷󱤅"], timePassed, 3000, SITELEN_PONA) + "󱦑"),
       aboutme: "󱥄󱤖󱥡󱤉󱤴",
       about: [
