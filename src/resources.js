@@ -4,13 +4,15 @@ export const resources = {
   en: {
     translation: { 
       greeting: ["hi, i'm ", "."],
+      longerGreeting: ["hi, my name is joshua, but you can call me ", "."],
       name: timePassed => wordFromSecond(["shua", "tbdhk"], timePassed, 3000),
       aboutme: "about me",
       about: [
         ["i'm currently a high school student living in _. i study _, as well as math, physics and economics.", ["Singapore", "computing"]],
+        ["i have just finished my _ and am applying for university in _.", ["a-levels", "the UK"]],
         ["i spend a lot of time _ and working on my own projects, some of which you can see below.", ["programming"]],
         ["i used to learn natlangs, but i've realised that _ and _ are much more suited to my interests.", ["toki pona", "tokiponidos"]],
-        ["i also do street dance, sing, and play the piano. in my _ free time, i write and produce my own music.", ["really"]]
+        ["i have many other hobbies, such as playing the piano, singing, street dance and crochet. i also write and produce my own music.", []],
       ],
       subdomains: [
         { domain: "matrix", description: "my personal blog. i write about my thoughts as well as document development and other things here." },
@@ -30,9 +32,10 @@ export const resources = {
       aboutme: "󱥄󱤖󱥡󱤉󱤴",
       about: [
         ["󱤴󱤑󱥍󱦗󱤖󱦕󱥡󱦘󱤬󱤰_󱦜󱤴󱤖󱦕󱥡󱤉_󱤉󱤿󱥡󱤽󱤉󱤿󱥡󱥩󱤉󱤿󱥡󱤋", ["󱦐󱥝󱦝󱤖󱦜󱥔󱦜󱦑", "󱤿󱥡󱥍󱦗󱤎󱦕󱤽󱦘"]],
+        ["󱤴󱥐_ 󱤡󱤴󱤃󱤖󱦖󱥡󱤬󱤰_", ["󱥱󱥡󱥣", "󱦐󱤌󱥁󱤧󱤍󱦑"]],
         ["󱥫󱤼󱤡󱤴󱥉󱤉_󱦜󱥞󱤘󱤮󱤉󱥆󱤼󱤬󱤪󱥁", ["󱤎󱥝󱥍󱦗󱤎󱦕󱤽󱦘"]],
         ["󱥫󱥶󱤡󱤴󱤖󱦕󱥡󱤉󱥬󱥍󱦗󱥉󱤂󱦘󱦜󱥨󱥫󱥝󱤡󱤴󱤖󱦕󱥡󱤉_󱤉_", ["󱥬󱦖󱥔", "󱥬󱦕󱤚󱥍󱦗󱥬󱦖󱥔󱦘"]],
-        ["󱥹󱤡󱤴󱥩󱤻󱤉󱥛󱤧󱤕󱦕󱤻󱤙󱥰󱤧󱤕󱦕󱤻󱤙󱤎󱦜󱥫󱤡󱤴_", ["󱥉󱤉󱤕󱤻󱥝"]]
+        ["󱥹󱤡󱤴󱤕󱦖󱤻󱤙󱥰󱤧󱤕󱦕󱤻󱤙󱤎󱤧󱥉󱤉󱤕󱦕󱤻󱥝󱤧󱥩󱤻󱤧󱥉󱤉󱤥󱤙󱥊", []]
       ],
       subdomains: [
         { domain: "matrix", description: "󱥁󱤧󱤪󱤴󱦜󱤴󱤪󱤉󱥎󱤴󱤉󱤿󱥉󱤉󱤆󱤼󱤬󱥁" },

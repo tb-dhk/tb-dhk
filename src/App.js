@@ -210,7 +210,7 @@ function App() {
       <div className="page">
         <div className="about-header">{i18next.t("aboutme")}</div>
         <div className={`about-me ${i18next.language}`}>
-          <p>{i18next.t("greeting")[0]}<Glow content={i18next.t("name")(timePassed)} />{i18next.t("greeting")[1]}</p>
+          <p>{i18next.t("longerGreeting")[0]}<Glow content={i18next.t("name")(timePassed)} />{i18next.t("greeting")[1]}</p>
           {i18next.t("about").map(i => <p>{insertGlow(...i)}</p>)}
         </div>
       </div>
